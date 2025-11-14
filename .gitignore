@@ -1,1 +1,24 @@
+# Binaries
+main
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build
+bin/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment
 .env
+*.env
+
+# Docker volumes
+db-data/
